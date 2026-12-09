@@ -1,0 +1,8 @@
+{
+  "plugin.scaleway-dns.name": "Scaleway",
+  "plugin.scaleway-dns.description": "ACME DNS-01 via Scaleway.",
+  "plugin.scaleway-dns.access.scwSecretKey": "Secret key",
+  "plugin.scaleway-dns.access.scwProjectId": "Project to use (optional)",
+  "plugin.scaleway-dns.config.scwAccessKey": "Access key",
+  "plugin.scaleway-dns.config.scwHttpTimeout": "API request timeout in seconds"
+}

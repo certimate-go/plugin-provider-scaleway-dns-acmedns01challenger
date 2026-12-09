@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "scaleway-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "scwSecretKey",
+        "valueType": "secret",
+        "labelKey": "plugin.scaleway-dns.access.scwSecretKey",
+        "secret": true
+      },
+      {
+        "name": "scwProjectId",
+        "valueType": "text",
+        "labelKey": "plugin.scaleway-dns.access.scwProjectId"
+      }
+    ]
+  }
+}

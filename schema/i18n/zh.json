@@ -1,0 +1,8 @@
+{
+  "plugin.scaleway-dns.name": "Scaleway",
+  "plugin.scaleway-dns.description": "通过 Scaleway 完成 ACME DNS-01 验证。",
+  "plugin.scaleway-dns.access.scwSecretKey": "SCW 密钥 密钥",
+  "plugin.scaleway-dns.access.scwProjectId": "SCW 项目 ID",
+  "plugin.scaleway-dns.config.scwAccessKey": "SCW 访问 密钥",
+  "plugin.scaleway-dns.config.scwHttpTimeout": "SCW HTTP 超时"
+}

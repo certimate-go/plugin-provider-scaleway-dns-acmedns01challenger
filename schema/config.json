@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "scaleway-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "scwAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.scaleway-dns.config.scwAccessKey",
+        "secret": true
+      },
+      {
+        "name": "scwHttpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.scaleway-dns.config.scwHttpTimeout"
+      }
+    ]
+  }
+}
